@@ -7,4 +7,4 @@ Elasticsearch client library for Common Lisp.
 | commit  | 2b85251                                                |
 | systems | cl-elastic                                             |
 |---------+--------------------------------------------------------|
- 
+  
